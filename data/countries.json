@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T21:59:36Z",
+ "updated": "2026-12-27T16:13:06Z",
  "countries": [
   {
    "code": "sa",
-   "visitors": 100
+   "visitors": 101
   },
   {
    "code": "dz",
@@ -11,7 +11,7 @@
   },
   {
    "code": "us",
-   "visitors": 15
+   "visitors": 17
   },
   {
    "code": "ly",
@@ -20,6 +20,10 @@
   {
    "code": "sn",
    "visitors": 3
+  },
+  {
+   "code": "ie",
+   "visitors": 2
   },
   {
    "code": "iq",
@@ -43,10 +47,6 @@
   },
   {
    "code": "id",
-   "visitors": 1
-  },
-  {
-   "code": "ie",
    "visitors": 1
   },
   {
